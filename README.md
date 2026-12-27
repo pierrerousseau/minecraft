@@ -3,93 +3,93 @@ Minecraft tips &amp; tricks
 
 ## Start
 
-This is how I start a Minecraft game from the begining to the following objectives (not ordered) :
+This is how I start a Minecraft game from the beginning, working towards the following objectives (in no particular order):
 
-* Anvil (28 iron ingots)
+* Anvil (31 iron ingots)
 * Bed (3 wood planks, 3 wool)
-* Brewing Stand (3 cobblestones, 1 blaze rod)
-* Enchantment Table (4 obsidians, 2 diamonds, 1 book (1 leather, 3 papers (3 sugar canes)))
-  * 15 bookshelves (90 wood planks, 45 books (45 leather, 135 papers (135 sugar canes)))
-* full diamond armor with 30+ xp enchant on each part (24 diamonds)
+* Brewing Stand (3 cobblestone, 1 blaze rod)
+* Enchantment Table (4 obsidian, 2 diamonds, 1 book (1 leather, 3 paper (3 sugar cane)))
+  * 15 bookshelves (90 wood planks, 45 books (45 leather, 135 paper (135 sugar cane)))
+* Full diamond armor with a 30+ XP enchantment on each piece (24 diamonds)
   * Helmet (5 diamonds)
   * Chestplate (8 diamonds)
   * Leggings (7 diamonds)
   * Boots (4 diamonds)
-* full basic diamond tools with 30+ xp enchant for each of them (9 diamonds, 6 sticks (4 wood planks), 5 strings)
+* Full set of basic diamond tools with a 30+ XP enchantment on each of them (9 diamonds, 12 sticks (6 wood planks), 5 string)
   * Sword (2 diamonds)
   * Axe (3 diamonds)
   * Pickaxe (3 diamonds)
   * Shovel (1 diamond)
-  * Fishing Rod (3 sticks (2 wood planks), 2 strings)
-  * Bow (3 sticks (2 wood planks), 3 strings)
+  * Fishing Rod (3 sticks (2 wood planks), 2 string)
+  * Bow (3 sticks (2 wood planks), 3 string)
 
-### first day (and night)
+### First day (and night)
 
 * Look around
-* Grab 1 dirt block, and place it on spawn
+* Grab 1 dirt block, and place it at the spawn point
 * Grab 3 wood blocks
 * Create 12 wood planks (3 wood blocks)
 * Create 1 crafting table (4 wood planks (1 wood block))
-* Create 1 wood pickaxe (2 sticks (2 wood planks (1 wood block)), 3 wood planks)
-* Grab 3 cobblestones
-* Create 1 stone axe (2 sticks (2 wood planks (1 wood block)), 3 cobblestones)
-* Take back the crafting table
-* Kill 2/3 animals to get some food
-  * Prefer sheeps (for wool)
-* Grab as much wood blocks as possible (until the axe breaks)
-  * Go for oak wood if possible, they deliver more saplings and apples
+* Create 1 wooden pickaxe (2 sticks (2 wood planks (1 wood block)), 3 wood planks)
+* Grab 3 cobblestone
+* Create 1 stone axe (2 sticks (2 wood planks (1 wood block)), 3 cobblestone)
+* Pick the crafting table back up
+* Kill 2 or 3 animals to get some food
+  * Preferably sheep (for wool)
+* Grab as many wood blocks as possible (until the axe breaks)
+  * Go for oak trees if possible, they drop more saplings and apples
   * You should have at least 96 wood blocks
 * Go back to the spawn point
-* Create a wood shovel (2 sticks (2 wood planks (1 wood block)), 1 wood plank (1 wood block))
+* Create a wooden shovel (2 sticks (2 wood planks (1 wood block)), 1 wood plank (1 wood block))
 * Build a small dirt house (40 dirt blocks)
-  * from the spawn point keep one block free all around you 
-  * then place 8 dirt blocks on each side
-  * and the last ones on the top
-  * keep one free space in the middle of each side
-* Replace 1 dirt block by the crafting table (so you can access it from inside and outside)
-* Create 54 ladders (126 sticks (64 wood planks (16 wood blocks))
-* Start to dig 
+  * From the spawn point, keep one block free all around you
+  * Then place 8 dirt blocks on each side
+  * And the last ones on top
+  * Keep one free space in the middle of each side
+* Replace 1 dirt block with the crafting table (so you can access it from inside and outside)
+* Create 54 ladders (126 sticks (64 wood planks (16 wood blocks)))
+* Start digging
   * In the house, between two blocks, dig 3 blocks on one side, 3 on the other side
-  * Grab 4 cobblestones
-  * Go up with the ladders
-  * Put a dirt block in order to have only one hole in the house at the spawn point 
-    * It will avoid you to fall in the side without ladders
-    * Make sure that the hole in the roof is right over the hole in the ground (to keep an eye on the day light)
-* Create a stone pickaxe (2 sticks (2 wood planks (1 wood block)), 3 cobblestones)
+  * Grab 4 cobblestone
+  * Go up using the ladders
+  * Place a dirt block so that there is only one hole in the house, at the spawn point
+    * It will prevent you from falling down the side without ladders
+    * Make sure that the hole in the roof is right over the hole in the ground (to keep an eye on the daylight)
+* Create a stone pickaxe (2 sticks (2 wood planks (1 wood block)), 3 cobblestone)
 * Create a stone shovel (2 sticks, 1 cobblestone)
 * Dig again
-  * Grab 8 cobblestones
+  * Grab 8 cobblestone
 * Create a furnace
-* Burn a wood block with the wooden pickaxe or the slapings to get charcoal
-* Grill the meat with wooden shovel and slapings
+* Smelt a wood block, using the wooden pickaxe or the saplings as fuel, to get charcoal
+* Cook the meat, using the wooden shovel and saplings as fuel
 * Create torches (1 stick, 1 charcoal)
   * Place one in the house (not needed, but it's better with light)
 * Create one chest (8 wood planks)
-* Dig until you find the bedrock
+* Dig until you reach bedrock
   * You will find some iron ore and coal
-    * Create 1 iron pickaxe as soon as possible (2 sticks, 3 iron ores)
+    * Create 1 iron pickaxe as soon as possible (2 sticks, 3 iron ore)
     * Create 1 bucket
     * Create 1 stone shovel
 
-### second day
+### Second day
 
 * Collect 18 seeds
-* Grab watter in the bucket
-* Create a 2x2 sqaure in the ground next to the house
+* Grab water with the bucket
+* Create a 2x2 square in the ground next to the house
   * Place water at one corner
   * Grab more water and place it at the opposite corner
   * Now you have infinite water
 * Create a fence gate (4 sticks, 2 wood planks)
-* Create 40 fences (14 sticks, 28 wood planks)
-* Using fences, create a 10x10 square and link it to the entry of your house with the last two fences
-  * Put watter in a hole in the middle
+* Create 42 fences (28 sticks, 56 wood planks)
+* Using fences, create an 11x11 square and link it to the entrance of your house with the last two fences
+  * Put water in a hole in the middle
   * Put torches all around
   * Create a stone hoe
-  * Create 9x9 farmland inside the 10x10 fences square (use hoe on grass)
-  * Place the seeds in line and let one line between each seed line
-  * When one grew, finish the lines (4 lines of 9 seeds)
-* Go back to the bedrock
-  * Create a 3x3 room to be sure to be at the top of the bedrock
+  * Create a 9x9 farmland inside the 11x11 fence square (use the hoe on grass)
+  * Plant the seeds in lines and leave one empty line between each seed line
+  * When some have grown, finish the lines (4 lines of 9 seeds)
+* Go back to bedrock
+  * Create a 3x3 room to make sure you are at the top of the bedrock
   * Add torches
 * Go up 6 blocks
 * Create a 4x3 room
@@ -98,18 +98,18 @@ This is how I start a Minecraft game from the begining to the following objectiv
   * Create 4 chests
   * Place them in this room
   * Add torches
-  * At each corner dig 1 time 
-* Start to mine
-  * Create lines of 30 blocs separated by 3 blocks each 
+  * Dig once at each corner
+* Start mining
+  * Create lines of 30 blocks, each separated by 3 blocks
   * Do it on 2 sides
   * Grab gold, iron and diamonds
-  * Keep coal, redstone and lapuzzi for when you'll need them or whe we'll need xp
+  * Keep coal, redstone and lapis lazuli for when you need them or when you need XP
 * When you get gold
-  * Create 1 clock (4 gold ingots, 1 redstone pouder)
+  * Create 1 clock (4 gold ingots, 1 redstone dust)
 
-### next days
+### Next days
 
-* During day go hunt cows to grab 45 leather
-* During night, mine to grab diamonds
+* During the day, hunt cows to get 45 leather
+* During the night, mine to get diamonds
 
   
